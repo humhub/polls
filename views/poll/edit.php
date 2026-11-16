@@ -3,10 +3,10 @@
 use humhub\helpers\Html;
 use humhub\modules\content\widgets\richtext\RichTextField;
 use humhub\modules\polls\widgets\AddAnswerInput;
-use humhub\modules\ui\icon\widgets\Icon;
 use humhub\widgets\bootstrap\Alert;
 use humhub\widgets\bootstrap\Button;
 use humhub\widgets\form\ActiveForm;
+use humhub\widgets\Icon;
 
 /** @var  $poll \humhub\modules\polls\models\Poll */
 

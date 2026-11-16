@@ -140,7 +140,7 @@ class Poll extends ContentActiveRecord
 
     public function getIcon()
     {
-        return 'fa-bar-chart';
+        return 'chart-bar';
     }
 
     public function isResetAllowed()

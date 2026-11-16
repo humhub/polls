@@ -13,6 +13,6 @@ use humhub\widgets\bootstrap\Link;
             ->cssClass('dropdown-item')
         : Link::to(Yii::t('PollsModule.base', 'Close Poll'))
             ->action('close', $poll->content->container->createUrl('/polls/poll/close', ['id' => $poll->id]), '[data-poll=' . $poll->id . ']')
-            ->icon('times')
+            ->icon('x')
             ->cssClass('dropdown-item') ?>
 </li>

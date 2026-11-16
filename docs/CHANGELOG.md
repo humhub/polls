@@ -1,6 +1,11 @@
 Changelog
 =========
 
+1.6.0 (Unreleased)
+------------------
+- Enh: Core `StreamEntryResponse` and `Icon` instead of the deprecated `stream` and `ui` module classes
+- Enh: Tabler icons for the poll type, the answer buttons and the close button
+
 1.5.2 (October 13, 2026)
 ------------------------
 - Fix: Refined poll update handling

@@ -2,11 +2,11 @@
 
 namespace humhub\modules\polls\controllers;
 
+use humhub\modules\content\actions\StreamEntryResponse;
 use humhub\modules\content\components\ContentContainerController;
 use humhub\modules\polls\models\Poll;
 use humhub\modules\polls\models\PollAnswer;
 use humhub\modules\polls\widgets\WallCreateForm;
-use humhub\modules\stream\actions\StreamEntryResponse;
 use humhub\modules\user\models\User;
 use humhub\modules\user\widgets\UserListBox;
 use humhub\helpers\Html;
