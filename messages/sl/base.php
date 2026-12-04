@@ -1,7 +1,7 @@
 <?php
 
 return [
-    'Cancel' => 'Odpovej',
+    'Cancel' => 'Prekliči',
     'Save' => 'Shrani',
     '<strong>Note:</strong> The result is hidden until the poll is closed by a moderator.' => '',
     'Access denied!' => '',
